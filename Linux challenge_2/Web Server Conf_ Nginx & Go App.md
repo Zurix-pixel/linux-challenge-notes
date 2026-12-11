@@ -6,15 +6,6 @@
 
 ---
 
-## Table of Contents
-
-- Part 1: Install Nginx
-- Part 2: DNS Configuration
-- Part 3: Install & Configure Firewalld
-- Part 4: Run Go Application
-- Part 5: Nginx Configuration
-- Part 6: Enable Nginx Service
-- Part 7: Final Verification
 
 ---
 

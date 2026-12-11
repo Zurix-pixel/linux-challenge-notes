@@ -6,18 +6,7 @@
 
 ---
 
-## Table of Contents
 
-- Part 1: Linux Group Management
-- Part 2: Install LVM Package
-- Part 3: Physical Volume (PV)
-- Part 4: Volume Group (VG)
-- Part 5: Logical Volume (LV)
-- Part 6: Filesystem Configuration
-- Part 7: Mount Configuration
-- Part 8: Group Ownership & Permissions
-- Part 9: Final Verification
-- Part 10: Important Command Options
 
 ---
 
